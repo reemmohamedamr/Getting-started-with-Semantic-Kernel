@@ -27,6 +27,9 @@ var chatCompletionService = kernel.GetRequiredService<IChatCompletionService>();
 // Add a plugin (the LightsPlugin class is defined below)
 kernel.Plugins.AddFromType<LightsPlugin>("Lights");
 
+// Add a plugin (the WeatherPlugin class is defined below)
+kernel.Plugins.AddFromType<WeatherPlugin>("units");
+
 // Enable planning
 OpenAIPromptExecutionSettings openAIPromptExecutionSettings = new() 
 {
